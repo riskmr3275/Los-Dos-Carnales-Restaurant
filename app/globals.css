@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&family=Fredoka+One&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-montserrat: "Montserrat", system-ui, sans-serif;
+  --font-fredoka: "Fredoka One", cursive;
+
+  /* Mexican Brand Colors */
+  --mexican-red: #C62828;
+  --mexican-red-light: #EF5350;
+  --mexican-yellow: #FDD835;
+  --mexican-yellow-dark: #F9A825;
+  --mexican-green: #2E7D32;
+  --mexican-green-light: #43A047;
+  --mexican-cream: #FFF8F0;
+  --mexican-dark: #1A0A00;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: var(--mexican-cream);
+  color: var(--mexican-dark);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C62828;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #EF5350;
+}
+
+/* Smooth scroll sections */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Mexican pattern overlay utility */
+.mexican-pattern-bg {
+  background-color: #C62828;
+  background-image:
+    linear-gradient(45deg, rgba(253,216,53,0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(253,216,53,0.08) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(253,216,53,0.08) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(253,216,53,0.08) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+/* Decorative border utility */
+.mexican-border {
+  border: 3px solid var(--mexican-yellow);
+  outline: 2px solid var(--mexican-red);
+  outline-offset: 4px;
+}
+
+/* Fiesta card */
+.fiesta-card {
+  background: white;
+  border: 2px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.fiesta-card:hover {
+  border-color: var(--mexican-yellow);
+  box-shadow: 0 8px 32px rgba(198, 40, 40, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Popular badge */
+.popular-badge {
+  background: var(--mexican-red);
+  color: white;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 4px 10px;
+  font-family: var(--font-montserrat);
+}
